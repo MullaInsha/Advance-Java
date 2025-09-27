@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+<bean id="myStudent" class="ListOfObject.Student">
+<property name="name" value="Insha">
+</property>
+<property name="email" value="insha@gmail.com"></property>
+<property name="subject">
+<list>
+<ref bean="mySub1"/>
+<ref bean="mySub2"/>
+</list></property>
+</bean>
+
+<bean id="mySub1" class="ListOfObject.Subject">
+<property name="name" value="Java">
+</property>
+<property name="days" value="100"></property>
+</bean>
+
+<bean id="mySub2" class="ListOfObject.Subject">
+<property name="name" value="HTML">
+</property>
+<property name="days" value="20"></property>
+</bean>
+</beans>

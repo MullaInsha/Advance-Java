@@ -1,0 +1,16 @@
+127.0.0.1 - - [13/Sep/2024:09:15:58 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [13/Sep/2024:09:16:00 +0530] "GET /Task/ HTTP/1.1" 200 486
+0:0:0:0:0:0:0:1 - - [13/Sep/2024:09:16:01 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [13/Sep/2024:09:16:07 +0530] "GET /Task/first?name=Insha+Mulla&email=inshasmulla%40gmail.com&phone=07769921349&password=7878 HTTP/1.1" 500 1357
+0:0:0:0:0:0:0:1 - - [13/Sep/2024:09:16:54 +0530] "GET /Task/first?name=Insha+Mulla&email=inshasmulla%40gmail.com&phone=07769921349&password=7878 HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [13/Sep/2024:09:17:41 +0530] "GET /Task/first?name=Insha+Mulla&email=inshasmulla%40gmail.com&phone=07769921349&password=7878 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Sep/2024:09:18:04 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [13/Sep/2024:09:18:04 +0530] "GET /Task/ HTTP/1.1" 200 486
+0:0:0:0:0:0:0:1 - - [13/Sep/2024:09:18:12 +0530] "GET /Task/first?name=Insha+Mulla&email=inshasmulla%40gmail.com&phone=07769921349&password=67878 HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [13/Sep/2024:09:18:12 +0530] "GET /Task/register.jsp?error=Email%20already%20exists HTTP/1.1" 200 544
+0:0:0:0:0:0:0:1 - - [13/Sep/2024:09:18:16 +0530] "GET /Task/register.jsp?error=Email%20already%20exists HTTP/1.1" 200 544
+0:0:0:0:0:0:0:1 - - [13/Sep/2024:09:18:37 +0530] "GET /Task/first?name=Insha+Mulla&email=inshasmullyya%40gmail.com&phone=07769921349&password=565767 HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [13/Sep/2024:09:18:37 +0530] "GET /Task/login.jsp HTTP/1.1" 200 272
+0:0:0:0:0:0:0:1 - - [13/Sep/2024:09:18:57 +0530] "GET /Task/ HTTP/1.1" 200 486
+0:0:0:0:0:0:0:1 - - [13/Sep/2024:09:23:49 +0530] "GET /Task/first?name=Insha+Mulla&email=inshasmulla%40gmail.com&phone=07769921349&password=57656 HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [13/Sep/2024:09:23:49 +0530] "GET /Task/register.jsp?error=Email%20already%20exists HTTP/1.1" 200 544

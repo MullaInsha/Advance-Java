@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;Cache&apos; to &apos;FirstLevelCache&apos;" description="Rename resource &apos;Cache&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/Cache" name="FirstLevelCache" stamp="1727413623175" updateReferences="true"/>
+</session>

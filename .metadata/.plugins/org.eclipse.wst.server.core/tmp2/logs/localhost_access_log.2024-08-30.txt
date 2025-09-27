@@ -1,0 +1,11 @@
+127.0.0.1 - - [30/Aug/2024:10:14:57 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [30/Aug/2024:10:15:00 +0530] "GET /Task/ HTTP/1.1" 200 482
+0:0:0:0:0:0:0:1 - - [30/Aug/2024:10:15:00 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [30/Aug/2024:10:15:22 +0530] "GET /Task/ HTTP/1.1" 200 482
+0:0:0:0:0:0:0:1 - - [30/Aug/2024:10:15:41 +0530] "GET /Task/first?name=Insha+Mulla&email=inshasmulla%40gmail.com&phone=7769921349&password=123 HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [30/Aug/2024:10:17:26 +0530] "GET /Task/first?name=dinga&email=dinga%40gmail.com&phone=2345609876&password=123 HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [30/Aug/2024:10:17:26 +0530] "GET /Task/login.jsp HTTP/1.1" 200 272
+0:0:0:0:0:0:0:1 - - [30/Aug/2024:10:17:54 +0530] "GET /Task/home?email=dinga%40gmail.com&password=123 HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [30/Aug/2024:10:17:54 +0530] "GET /Task/Home.jsp HTTP/1.1" 200 233
+0:0:0:0:0:0:0:1 - - [30/Aug/2024:10:17:56 +0530] "GET /Task/detail.jsp HTTP/1.1" 200 249
+0:0:0:0:0:0:0:1 - - [30/Aug/2024:10:18:03 +0530] "GET /Task/home?email=dinga%40gmail.com&password=1233 HTTP/1.1" 200 285

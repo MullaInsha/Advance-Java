@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\91902\Advance Java\Hidden_form_filled\pom.xml"/>
+			<item value="C:\Users\91902\Advance Java\Read_Property\src\main\java\com\ty\bean\Test.java"/>
+			<item value="C:\Users\91902\Advance Java\Read_data\pom.xml"/>
+			<item value="C:\Users\91902\Advance Java\FirstMVCProject\pom.xml"/>
+			<item value="C:\Users\91902\Desktop\FirstMVC\FirstMVC\pom.xml"/>
+			<item value="C:\Users\91902\Advance Java\Read_Property\src\main\java\com\ty\bean\Config.java"/>
+			<item value="C:\Users\91902\Advance Java\Read_Property\src\main\java\com\ty\bean"/>
+			<item value="C:\Users\91902\Advance Java\No_XML_Based\src\main\java\mobile\Test.java"/>
+			<item value="C:\Users\91902\Advance Java\XMLAndAnnotation\src\main\java\com\ty\Student.java"/>
+			<item value="C:\Users\91902\Advance Java\PropertyInjection\src\main\java\Student\Test.java"/>
+			<item value="C:\Users\91902\Advance Java\PostConstruct_PreDistroy\src\main\java\config.xml"/>
+			<item value="C:\Users\91902\Advance Java\PropertyInjection"/>
+			<item value="C:\Users\91902\Advance Java\ConstructorInjection\src\main\java\MapObject\Test.java"/>
+			<item value="C:\Users\91902\Advance Java\MultipliXLMfile\src\main\java\config1.xml"/>
+			<item value="C:\Users\91902\Advance Java\SpringFirst\src\main\java\Driver2.java"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="internal"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="check1.check1"/>
+		</list>
+		<list key="groupId">
+			<item value="check1"/>
+		</list>
+		<list key="artifactId">
+			<item value="check1"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\91902\Desktop\FirstMVC"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+</section>

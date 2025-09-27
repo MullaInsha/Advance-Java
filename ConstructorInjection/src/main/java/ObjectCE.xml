@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    
+<bean id="myEngine" class="Car_Engine.Engine">
+<constructor-arg value="1000"></constructor-arg>
+<constructor-arg value="Petrol"></constructor-arg>
+</bean>
+
+
+<bean id="myCar" class="Car_Engine.Car">
+<constructor-arg value="TATA"></constructor-arg>
+<constructor-arg ref="myEngine"></constructor-arg>
+
+</bean>
+
+</beans>

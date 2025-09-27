@@ -1,0 +1,22 @@
+package task;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+
+public class Register {
+	public static void main(String[] args) {
+	
+		
+		try(Connection con=DriverManager.getConnection("jdbc:postgresql://localhost:5432/company?user=postgres&password=root"))
+			Class.forName("org.postgresql.Driver");
+			System.out.println("driver loaded");
+		} catch (ClassNotFoundException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		
+	}
+	
+	
+	
+}
